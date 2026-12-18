@@ -450,7 +450,7 @@ else if(navigator.serviceWorker){
  const worker=reg.installing||reg.waiting||reg.active
  if(!worker)return failed()
  const verify=async()=>{if(worker.state==='redundant')return failed()
- if(worker.state==='activated'){let c=await caches.open('eq7-v20-20261218-02');(await c.keys()).length===60?ready():failed()}}
+ if(worker.state==='activated'){let c=await caches.open('eq7-v20-20261218-03');(await c.keys()).length===60?ready():failed()}}
  worker.addEventListener('statechange',verify);await verify()
  }).catch(failed)
 }
